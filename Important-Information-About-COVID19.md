@@ -16,7 +16,7 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
 1.  Coronavirus: The Hammer and the Dance, Medium [article](https://medium.com/@tomaspueyo/coronavirus-the-hammer-and-the-dance-be9337092b56) [March 19, 2020]
 1. COVID-19: Why I&#39;m Very Concerned — Despite what should have been ample warning, the U.S. may get blindsided, Medical [article](https://www.medpagetoday.com/infectiousdisease/covid19/85324) [March 9, 2020]
 1. Singapore contained Coronavirus. Could other countries learn from its approach?, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/singapore-response-contained-coronavirus-covid19-outbreak) [March 5, 2020]
-1. 3 charts that helped change coronavirus policy in the UK and US, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/3-charts-that-changed-coronavirus-policy-in-the-uk-and-us/)[March 17, 2020]
+1. 3 charts that helped change coronavirus policy in the UK and US, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/3-charts-that-changed-coronavirus-policy-in-the-uk-and-us/) [March 17, 2020]
   
 ## Treatment
   1. 
