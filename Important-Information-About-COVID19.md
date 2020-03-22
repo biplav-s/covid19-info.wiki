@@ -15,7 +15,7 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
   1. Coronavirus: Why You Must Act Now, [article](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) [March 10, 2020]
   2. Coronavirus: The Hammer and the Dance, [article](https://medium.com/@tomaspueyo/coronavirus-the-hammer-and-the-dance-be9337092b56) [March 19, 2020]
   3. COVID-19: Why I&#39;m Very Concerned — Despite what should have been ample warning, the U.S. may get blindsided, [article](https://www.medpagetoday.com/infectiousdisease/covid19/85324) [March 9, 2020]
-  4. Singapore contained Coronavirus. Could other countries learn from its approach?, [artcile](https://www.weforum.org/agenda/2020/03/singapore-response-contained-coronavirus-covid19-outbreak) [March 5, 2020]
+  4. Singapore contained Coronavirus. Could other countries learn from its approach?, [article](https://www.weforum.org/agenda/2020/03/singapore-response-contained-coronavirus-covid19-outbreak) [March 5, 2020]
   
 - Treatment
   1. 
