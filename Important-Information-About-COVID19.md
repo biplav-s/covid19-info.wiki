@@ -24,9 +24,9 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
 **Resources** :
 
 1. List of US universities and their class status,  [Google sheet](https://docs.google.com/spreadsheets/u/0/d/1tTrVvlAntKL9OZgL3sBz-LTb9bmW5K70R-bFdSnLcyQ/htmlview?fbclid=IwAR2Pu9CblxM6Z6sMsgy2hKtJNyDIPfHm3oZ95v_E8NMb4GvlEyQRXYG6YbA#gid=0)
-2. Kaggle competitions
->* Data analysis kernels, many including this with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from John Hopkins Institute.
-
+2. Data and Kaggle competitions
+>* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering (JHU CSSE)[https://github.com/CSSEGISandData/COVID-19][Data updated daily]
+>* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* NLP by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
 
 
