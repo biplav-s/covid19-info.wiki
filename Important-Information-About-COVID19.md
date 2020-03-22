@@ -32,6 +32,6 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
 
 **Aggregate information source** :
 
-1. Maintained at [Columbia University](http://www.kiragoldner.com/covid19/)
+1. Maintained at [Columbia University](http://www.kiragoldner.com/covid19/) [Continously updated]
 2. TED talks about viruses, [playlist](https://www.ted.com/playlists/735/the_fight_against_viruses) [Continously updated]
 
