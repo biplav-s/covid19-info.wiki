@@ -5,7 +5,7 @@
   2. Information from USA's Center for Disease Control [CDC](https://www.cdc.gov/coronavirus/2019-ncov/faq.html), [Continously updated]
   
 - Impact
-  1. Post by (Dr. Craig Feied)[https://www.facebook.com/craig.feied/posts/10158020035772622][Feb 26, 2020]
+  1. Post by [Dr. Craig Feied](https://www.facebook.com/craig.feied/posts/10158020035772622)[Feb 26, 2020]
   2. High Temperature and High Humidity Reduce the Transmission of COVID-19 [paper](https://papers.ssrn.com/sol3/Papers.cfm?abstract_id=3551767) [March 10, 2020]
   3. Spread of SARS-CoV-2 Coronavirus likely to be constrained by climate, Miguel B. Araujo, Babak Naimi
 medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728) [March 16, 2020]
