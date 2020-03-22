@@ -6,7 +6,4 @@
    extend and contribute.
    
 ## Content
-- See [references] (https://github.com/biplav-s/covid19-info/blob/master/references.md) to know about the disease, impact, and emerging information.
-- See [triage procedure] (https://github.com/biplav-s/covid19-info/blob/master/files/AIIMS-COVID19TriageProcedure-20200321-WA0078.jpg) recommended by India's top hospital for corona patients.
-
-
+- Navigate pages to know more [about the disease](https://github.com/biplav-s/covid19-info/wiki/Important-Information-About-COVID19) and how authorities are advising to [act](https://github.com/biplav-s/covid19-info/wiki/Determining-Severity) based on symptoms.
