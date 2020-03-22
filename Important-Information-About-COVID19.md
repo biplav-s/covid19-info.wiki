@@ -1,5 +1,3 @@
-Welcome to the covid19-info wiki!
-
 **Information** :
 
 - About the disease
