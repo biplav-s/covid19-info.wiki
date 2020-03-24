@@ -19,7 +19,8 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
 1. 3 charts that helped change coronavirus policy in the UK and US, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/3-charts-that-changed-coronavirus-policy-in-the-uk-and-us/) [March 17, 2020]
   
 ## Treatment
-  1. 
+1. UK's NHS triage [website](https://111.nhs.uk/covid-19/)
+1. Government of India's [conversation agent](https://covidout.in/)
 
 
 # Resources
