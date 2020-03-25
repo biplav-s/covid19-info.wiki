@@ -5,11 +5,12 @@
   2. Information from USA's Center for Disease Control, Site of [CDC](https://www.cdc.gov/coronavirus/2019-ncov/faq.html), [Continously updated]
   
 ## Impact
-  1. Facebook Post by [Dr. Craig Feied](https://www.facebook.com/craig.feied/posts/10158020035772622)[Feb 26, 2020] on likely scenarios.
-  2. High Temperature and High Humidity Reduce the Transmission of COVID-19, [paper](https://papers.ssrn.com/sol3/Papers.cfm?abstract_id=3551767) [March 10, 2020]
-  3. Spread of SARS-CoV-2 Coronavirus likely to be constrained by climate, Miguel B. Araujo, Babak Naimi
-medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728) [March 16, 2020]
-  4. Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand, [paper](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf) [March 16, 2020]
+1.   Facebook Post by [Dr. Craig Feied](https://www.facebook.com/craig.feied/posts/10158020035772622)[Feb 26, 2020] on likely scenarios.
+1.   High Temperature and High Humidity Reduce the Transmission of COVID-19, [paper](https://papers.ssrn.com/sol3/Papers.cfm?abstract_id=3551767) [March 10, 2020]
+1.   Spread of SARS-CoV-2 Coronavirus likely to be constrained by climate, Miguel B. Araujo, Babak Naimi
+  medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728) [March 16, 2020]
+1.   Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand, [paper](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf) [March 16, 2020]
+1. List of US universities and disruption in their classes; a status - [Google sheet](https://docs.google.com/spreadsheets/u/0/d/1tTrVvlAntKL9OZgL3sBz-LTb9bmW5K70R-bFdSnLcyQ/htmlview?fbclid=IwAR2Pu9CblxM6Z6sMsgy2hKtJNyDIPfHm3oZ95v_E8NMb4GvlEyQRXYG6YbA#gid=0)
   
 ## Controlling
 1. Coronavirus: Why You Must Act Now, Medium [article](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) [March 10, 2020]
@@ -28,14 +29,13 @@ medRxiv 2020.03.12.20034728; [paper](https://doi.org/10.1101/2020.03.12.20034728
 
 # Resources
 
-1. List of US universities and their class status,  [Google sheet](https://docs.google.com/spreadsheets/u/0/d/1tTrVvlAntKL9OZgL3sBz-LTb9bmW5K70R-bFdSnLcyQ/htmlview?fbclid=IwAR2Pu9CblxM6Z6sMsgy2hKtJNyDIPfHm3oZ95v_E8NMb4GvlEyQRXYG6YbA#gid=0)
-2. Data and Kaggle competitions
+1. Data and Kaggle competitions
 >* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]
 >* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* NLP data by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
-3. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
-4. Data science problems
->* 12 Data Science Problems in Mitigating and Managing Pandemics Like COVID-19 by [Kush Varshney](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/)
+1. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
+1. Data science problems
+>* [12 Data Science Problems](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/) in Mitigating and Managing Pandemics Like COVID-19 by Kush Varshney, IBM [March 21, 2020]
 
 
 # Aggregate information source
