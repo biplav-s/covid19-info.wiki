@@ -1,0 +1,11 @@
+
+### Vaccination
+* Covid19 vaccine Human Trials- Jennifer Haller to be the first person to be given the first shot of the vaccine for covid19 as part of clinical trials in Seattle. [Source](https://www.weforum.org/agenda/2020/03/human-trial-coronavirus-vaccine-covid19-health-science/)
+
+### Building Immunity    
+* Herd immunity as explained by [MIT Tech review](https://github.com/biplav-s/covid19-info/blob/master/paper/What%20is%20herd%20immunity%20and%20can%20it%20stop%20the%20coronavirus_%20-%20MIT%20Technology%20Review.pdf) can be used for increasing the immunity of the people. Families who are tested negative can interact with one another to increase immunity.
+* Major Concern: With the flu season around the corner in two months(monsoon starts in July for India), it's very important to control the situation. Below is a similar source which describes why using the H1N1 case (first paragraph). Once it arrives, we will not be having a seasonal advantage. But, will be prepared with types of equipment (ventilators as such and odd enough volunteers to ease the process) and tracking cases would be easy from the mobile app tracker mentioned in (3). [Source 1](http://www.cidrap.umn.edu/news-perspective/2009/08/h1n1-flu-breaking-news-monsoon-and-flu-atypical-cases-school-nurse-shortage) 
+
+### Technology
+* Self-reporting disease tracker: [United Kingdom](https://covid.joinzoe.com/), [Singapore](https://www.businessinsider.in/tech/news/singapore-is-using-a-high-tech-surveillance-app-to-track-the-coronavirus-keeping-schools-and-businesses-open-heres-how-it-works-/articleshow/74797714.cms), [India](https://thenextweb.com/in/2020/03/25/india-is-building-a-coronavirus-tracker-app-fueled-by-your-location-data/)
+* Using drones to deliver supplies. [Source 1](https://www.ft.com/content/c7d0dee1-6125-475c-9cc7-78f4671d7cea), [Source 2](https://www.theverge.com/2019/11/6/20951213/ups-drone-delivery-prescription-medication-north-carolina-pharmacy-matternet)
