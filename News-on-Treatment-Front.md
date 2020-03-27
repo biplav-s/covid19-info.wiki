@@ -9,3 +9,5 @@
 ### Technology
 * Self-reporting disease tracker: [United Kingdom](https://covid.joinzoe.com/), [Singapore](https://www.businessinsider.in/tech/news/singapore-is-using-a-high-tech-surveillance-app-to-track-the-coronavirus-keeping-schools-and-businesses-open-heres-how-it-works-/articleshow/74797714.cms), [India](https://thenextweb.com/in/2020/03/25/india-is-building-a-coronavirus-tracker-app-fueled-by-your-location-data/)
 * Using drones to deliver supplies. [Source 1](https://www.ft.com/content/c7d0dee1-6125-475c-9cc7-78f4671d7cea), [Source 2](https://www.theverge.com/2019/11/6/20951213/ups-drone-delivery-prescription-medication-north-carolina-pharmacy-matternet)
+
+_Contributed by Madhavan Pallan_
