@@ -33,7 +33,7 @@
 >* Private Apollo Hospital's web-based [chatbot](https://covid.apollo247.com/)
 >* Private website for [visualization](https://www.covid19india.org/)
 4. United States:
->* [Covid19 screening tool](https://www.apple.com/covid19), by private Apple in partnership with US' CDC. 
+>* [Covid19 screening tool](https://www.apple.com/covid19), by private Apple in partnership with US' CDC. Related news on National Public Radio [NPR](https://www.npr.org/2020/03/28/823251352/apples-new-tool-let-s-you-screen-yourself-for-covid-19)
 
 
 # Resources for Computer Scientists/ AI Enthusiasts
