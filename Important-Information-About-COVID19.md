@@ -27,11 +27,13 @@
   
 ## Treatment
 1. See wiki about [news on treatments](https://github.com/biplav-s/covid19-info/wiki/News-on-Treatment-Front).
-1. United Kingdom: 
+2. United Kingdom: 
 >* National Health System (NHS) website based [triage](https://111.nhs.uk/covid-19/)
-1. India: 
+3. India: 
 >* Private Apollo Hospital's web-based [chatbot](https://covid.apollo247.com/)
 >* Private website for [visualization](https://www.covid19india.org/)
+4. United States:
+>* [Covid19 screening tool](https://www.apple.com/covid19), by private Apple in partnership with US' CDC. 
 
 
 # Resources for Computer Scientists/ AI Enthusiasts
