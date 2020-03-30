@@ -42,10 +42,13 @@
 >* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]
 >* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* NLP data by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
-1. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
-1. Data science problems
+2. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
+3. Data science problems
 >* [12 Data Science Problems](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/) in Mitigating and Managing Pandemics Like COVID-19 by Kush Varshney, IBM [March 21, 2020]
 >* Call for [Open collaboration on COVID-19 participation](https://github.blog/2020-03-23-open-collaboration-on-covid-19/) by Martin Woordward [March 23, 2020]
+4. Role of AI in tackling COVID-19
+>* Enlisting AI in our war on coronavirus: Potential and pitfalls, by Subbarao Kambhampati, [Blog](https://thehill.com/opinion/technology/490005-enlisting-ai-in-our-war-on-coronavirus-potential-and-pitfalls)[29 March 2020]
+>* AI in the Age of COVID-19, by Oren Etzioni and Nicole DeCario, [Blog](https://medium.com/ai2-blog/ai-in-the-age-of-covid-19-5335b59efb81)[26 March 2020]
 
 
 # Aggregate information source
