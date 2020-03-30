@@ -42,6 +42,7 @@
 >* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]
 >* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* NLP data by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
+>* COVIDX launch $100K prize competition to develop AI to combat Covid-19 pandemic, [Competition](https://covidai.org/)
 2. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
 3. Data science problems
 >* [12 Data Science Problems](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/) in Mitigating and Managing Pandemics Like COVID-19 by Kush Varshney, IBM [March 21, 2020]
