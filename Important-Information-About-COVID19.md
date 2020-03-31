@@ -17,6 +17,7 @@
 >* COVID-19  roughly contributes a year’s worth of risk to dying.
 
 
+
   
 ## Controlling
 1. Coronavirus: Why You Must Act Now, Medium [article](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) [March 10, 2020]
@@ -43,7 +44,9 @@
 >* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* NLP data by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
 >* COVIDX launch $100K prize competition to develop AI to combat Covid-19 pandemic, [Competition](https://covidai.org/)
-2. Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
+2. Simulation of how strategies work
+>* Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
+>* Simulating an epidemic, [Youtube video](https://www.youtube.com/watch?v=gxAaO2rsdIs) [March 27, 2020]
 3. Data science problems
 >* [12 Data Science Problems](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/) in Mitigating and Managing Pandemics Like COVID-19 by Kush Varshney, IBM [March 21, 2020]
 >* Call for [Open collaboration on COVID-19 participation](https://github.blog/2020-03-23-open-collaboration-on-covid-19/) by Martin Woordward [March 23, 2020]
