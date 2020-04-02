@@ -40,8 +40,8 @@
 # Resources for Computer Scientists/ AI Enthusiasts
 
 1. Data and Kaggle competitions
->* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]
->* Example data analysis kernels (solvers) on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
+>* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]; Kernels (solvers) performing data analysis on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
+>* Data - Fine-grained US data by [New York Times](https://github.com/nytimes/covid-19-data)[Data updated frequently]
 >* NLP data by Allen Institute and others, [Open Research Challenge](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
 >* COVIDX launch $100K prize competition to develop AI to combat Covid-19 pandemic, [Competition](https://covidai.org/)
 2. Simulation of how strategies work
