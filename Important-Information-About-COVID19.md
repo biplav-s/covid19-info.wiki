@@ -13,6 +13,7 @@
 1.   Impact of non-pharmaceutical interventions (NPIs) to reduce COVID-19 mortality and healthcare demand, [paper](https://www.imperial.ac.uk/media/imperial-college/medicine/sph/ide/gida-fellowships/Imperial-College-COVID19-NPI-modelling-16-03-2020.pdf) [March 16, 2020]
 1. List of US universities and disruption in their classes; a status - [Google sheet](https://docs.google.com/spreadsheets/u/0/d/1tTrVvlAntKL9OZgL3sBz-LTb9bmW5K70R-bFdSnLcyQ/htmlview?fbclid=IwAR2Pu9CblxM6Z6sMsgy2hKtJNyDIPfHm3oZ95v_E8NMb4GvlEyQRXYG6YbA#gid=0)
 1. Commentary by Yuval Noah Harari, [The world after coronavirus](https://www.ft.com/content/19d90308-6858-11ea-a3c9-1fe6fedcca75)[March 20, 2020]
+1. A collection of commentaries on [When Can America Reopen From Its Coronavirus Shutdown?](https://www.politico.com/news/magazine/2020/04/02/coronavirus-economy-reopen-deaths-balance-analysis-159248), in Politico, [April 2, 2020]
 1. How much ‘normal’ risk does Covid represent? [Article](https://medium.com/wintoncentre/how-much-normal-risk-does-covid-represent-4539118e1196) by David Spiegelhalter [March 21, 2020]. 
 >* The average risk of dying each year is lowest at age 9 and then rises exponentially at about 9%, regardless of age; average risk of death doubles in 8 years thereafter.
 >* COVID-19  roughly contributes a year’s worth of risk to dying.
