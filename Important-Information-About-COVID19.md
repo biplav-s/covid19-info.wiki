@@ -1,5 +1,9 @@
 # Information
 
+## What's the status - minute by minute?
+1. Global view from [Johns Hopkins University dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
+2. View from India using crowd-sourced [COVID-19 Tracker](https://www.covid19india.org/)
+
 ## About the disease
   1. Information from United Nation's [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) [Continously updated]
   2. Information from USA's Center for Disease Control, Site of [CDC](https://www.cdc.gov/coronavirus/2019-ncov/faq.html), [Continously updated]
