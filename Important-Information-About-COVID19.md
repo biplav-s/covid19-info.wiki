@@ -33,6 +33,7 @@
 2. United Kingdom: 
 >* National Health System (NHS) website based [triage](https://111.nhs.uk/covid-19/)
 3. India: 
+>* Government of India's Arogya Setu App for disease and treatment information. [iOS](https://apps.apple.com/app/id505825357), [Android](https://play.google.com/store/apps/details?id=nic.goi.aarogyasetu)[Available only in India, April 2020]
 >* Private Apollo Hospital's web-based [chatbot](https://covid.apollo247.com/)
 >* Private website for [visualization](https://www.covid19india.org/)
 4. United States:
