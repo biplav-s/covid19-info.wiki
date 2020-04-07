@@ -51,6 +51,8 @@
 >* Data - 2019 Novel Coronavirus COVID-19 (2019-nCoV) Data Repository by Johns Hopkins Center for Systems Science and Engineering [JHU CSSE](https://github.com/CSSEGISandData/COVID-19)[Data updated daily]; Kernels (solvers) performing data analysis on Kaggle with [cleaned data](https://www.kaggle.com/sudalairajkumar/novel-corona-virus-2019-dataset/tasks?taskId=508) from JHU CSSE.
 >* Data - Fine-grained US data by [New York Times](https://github.com/nytimes/covid-19-data)[Data updated frequently]
 >* NLP data by Allen Institute and others, [Open Research Challenge on Kaggle](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
+>>* Search tool by IBM on [technical papers](https://www.research.ibm.com/covid19/deep-search/)[3 April 2020]
+>>* Search tool by [Iowa State University's BOA system](http://boa.cs.iastate.edu/boac/index.php)[1 April 2020]
 >* Competition
 >>* COVIDX launch $100K prize competition to develop AI to combat Covid-19 pandemic, [Competition](https://covidai.org/)
 >>* Government of India's [COVID 19 Solution Challenge](https://innovate.mygov.in/covid19/#tab6). See the extremely useful [resources](https://innovate.mygov.in/covid19/#tab6).
