@@ -1,10 +1,16 @@
 Growth rate in countries by time, according to the [New York Times visualization](https://www.nytimes.com/interactive/2020/world/coronavirus-maps.html), retrieved on April 7, 2020 and annotated with data for key countries.
 
+
 One sees that:
-* China had cases in January but it was able to control them since
-* US had large increase in January but it did not do enough and the cases spiked again from March onwards.
-* Spain and Italy did not act from Feb when cases started getting detected
-* Israel saw spurt in cases (>100 per 100K) since March but has been able to contain the death rate
-* India has controlled number of cases and deaths to less that <0.1 per 100,000. Cases increased initially in Feb but was contained drastically.
+1. China had cases in January but it was able to control them since
+2. US had large increase in January (Washington state) but it did not do enough and the cases spiked again from March onwards.
+3. Spain and Italy did not act in Feb when cases started getting detected and had a large, similar burst of cases later
+4. Israel saw spurt in cases (>100 per 100K) since March but has been able to contain the death rate (<1)
+5. India has controlled number of cases and deaths to less that <1 per 100,000. Cases increased initially in Feb but was contained drastically. It is seeing modest rise now.
+
+**Notes**:
+* US and South Korea shows similar spurts in case growth in two distinct time periods in Jan and March. But South Korea was decisive and controlled its death rate (<1).
+* The data and visualization has many limitations - under-reporting, growth rate across countries are incomparable, etc. So, please take this with some pinch of salt.
+* We hope countries learn best practices from each other.
 
 ![](https://github.com/biplav-s/covid19-info/blob/master/files/growth-rate-7Apr2020.png)
