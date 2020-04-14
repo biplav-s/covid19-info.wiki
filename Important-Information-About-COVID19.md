@@ -24,8 +24,6 @@
 >* The average risk of dying each year is lowest at age 9 and then rises exponentially at about 9%, regardless of age; average risk of death doubles in 8 years thereafter.
 >* COVID-19  roughly contributes a year’s worth of risk to dying.
 
-
-
   
 ## Controlling
 1. Coronavirus: Why You Must Act Now, Medium [article](https://medium.com/@tomaspueyo/coronavirus-act-today-or-people-will-die-f4d3d9cd99ca) [March 10, 2020]
