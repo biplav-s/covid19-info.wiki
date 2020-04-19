@@ -13,5 +13,6 @@
 
 ### About Disease and Symptoms
 * Loss of Smell Isn't Just a Coronavirus Symptom. It Could Be Key to Slowing the Spread. [Esquire article](https://www.esquire.com/news-politics/a32030330/coronavirus-sense-of-smell-covid-19/)[April 3, 2020]
+* [Nature paper](https://www.nature.com/articles/s41591-020-0869-5) reporting that 44% cases in China were without symptoms. [April 15, 2020]
 
 _Contributed by Madhavan Pallan_
