@@ -60,8 +60,10 @@
 >>* Government of India's [COVID 19 Solution Challenge](https://innovate.mygov.in/covid19/#tab6). See the extremely useful [resources](https://innovate.mygov.in/covid19/#tab6).
 
 2. Simulation of how strategies work
->* Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html).
->* Simulating an epidemic, [Youtube video](https://www.youtube.com/watch?v=gxAaO2rsdIs) [March 27, 2020]
+>* Interactive epidemic calculator (simulator) to understand Corona disease progression, [site](http://gabgoh.github.io/COVID/index.html). One can try new settings.
+>* Simulating an epidemic, [Youtube video](https://www.youtube.com/watch?v=gxAaO2rsdIs); explains how epidemic spreads under different conditions[March 27, 2020].
+>* An interesting visualization and explanation of how to tell if we are beating Covid-19, [Youtube video](https://www.youtube.com/watch?v=54XLXg4fYsc) [March 27, 2020]
+
 3. Data science problems
 >* [12 Data Science Problems](https://informationashvins.wordpress.com/2020/03/21/the-pandemic-bandwagon/) in Mitigating and Managing Pandemics Like COVID-19 by Kush Varshney, IBM [March 21, 2020]
 >* Call for [Open collaboration on COVID-19 participation](https://github.blog/2020-03-23-open-collaboration-on-covid-19/) by Martin Woordward [March 23, 2020]
