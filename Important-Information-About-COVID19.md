@@ -5,7 +5,7 @@
 2. Global view from the [New York Times](https://www.nytimes.com/interactive/2020/world/coronavirus-maps.html), [Continously updated]
 3. A peek into the [exponential growth of COVID-19](http://91-divoc.com/pages/covid-visualization/), [updated daily]
 4. View from India using crowd-sourced [COVID-19 Tracker](https://www.covid19india.org/), [Continously updated]
-5. View of transmission factor for different US states [Rt](https://rt.live/), [Continously updated]
+5. View of transmission factor for different US states [Rt](https://rt.live/), [Continously updated]. Here is [explanation and notebook on implementation](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
 
 ## About the disease
   1. Information from United Nation's [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) [Continously updated]
