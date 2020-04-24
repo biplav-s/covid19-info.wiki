@@ -1,0 +1,1 @@
+1. [Corona testing and footaball](https://medium.com/@FBodensteiner/corona-testing-what-are-the-options-for-the-bundesliga-cd6cdfe82fd2), [April 24, 2020]
