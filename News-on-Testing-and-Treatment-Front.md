@@ -1,4 +1,7 @@
 
+### Testing for Corona Virus
+* [Corona testing and footaball](https://medium.com/@FBodensteiner/corona-testing-what-are-the-options-for-the-bundesliga-cd6cdfe82fd2), [April 24, 2020]
+
 ### Vaccination
 * NIH clinical trial of investigational vaccine for COVID-19 begins, [Press release](https://www.nih.gov/news-events/news-releases/nih-clinical-trial-investigational-vaccine-covid-19-begins)[March 16, 2020]
 * Covid19 vaccine Human Trials- Jennifer Haller to be the first person to be given the first shot of the vaccine for covid19 as part of clinical trials in Seattle. [Source](https://www.weforum.org/agenda/2020/03/human-trial-coronavirus-vaccine-covid19-health-science/)
