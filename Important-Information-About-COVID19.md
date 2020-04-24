@@ -35,7 +35,7 @@
 1. 3 charts that helped change coronavirus policy in the UK and US, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/3-charts-that-changed-coronavirus-policy-in-the-uk-and-us/) [March 17, 2020]
   
 ## Treatment
-1. See wiki about [news on treatments](https://github.com/biplav-s/covid19-info/wiki/News-on-Treatment-Front).
+1. See wiki about [news on testing and treatments](https://github.com/biplav-s/covid19-info/wiki/News-on-Testing-and-Treatment-Front).
 2. United Kingdom: 
 >* National Health System (NHS) website based [triage](https://111.nhs.uk/covid-19/)
 3. India: 
