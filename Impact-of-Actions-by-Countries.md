@@ -1,3 +1,10 @@
+## Herd Immunity v/s Social Distancing - Case Study from Europe
+
+![](https://github.com/biplav-s/covid19-info/blob/master/files/sweden-apr2020.png)
+Full article is [here](https://www.cnn.com/2020/04/28/europe/sweden-coronavirus-lockdown-strategy-intl/index.html).
+
+## Analysis across countries
+
 Growth rate in countries by time, according to the [New York Times visualization](https://www.nytimes.com/interactive/2020/world/coronavirus-maps.html), retrieved on April 7, 2020 and annotated with markers for key countries.
 
 
