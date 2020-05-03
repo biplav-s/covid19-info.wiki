@@ -74,7 +74,7 @@
 4. Role of AI in tackling COVID-19
 >* Enlisting AI in our war on coronavirus: Potential and pitfalls, by Subbarao Kambhampati, [Blog](https://thehill.com/opinion/technology/490005-enlisting-ai-in-our-war-on-coronavirus-potential-and-pitfalls)[29 March 2020]
 >* AI in the Age of COVID-19, by Oren Etzioni and Nicole DeCario, [Blog](https://medium.com/ai2-blog/ai-in-the-age-of-covid-19-5335b59efb81)[26 March 2020]
-
+>* More on [AI and Covid19](https://github.com/biplav-s/covid19-info/wiki/AI-and-COVID-19) page.
 
 # Aggregate information source
 
