@@ -10,3 +10,4 @@
 - Go through the [quick summary](https://github.com/biplav-s/covid19-info/wiki/Quick-Summary-of-COVID-19-Problem) page which tries to convey the urgency for drastic action in a 3 charts.
 - See impact of [action taken by countries](https://github.com/biplav-s/covid19-info/wiki/Impact-of-Actions-by-Countries).
 - See the news on the [testing and treatment front](https://github.com/biplav-s/covid19-info/wiki/News-on-Testing-and-Treatment-Front).
+- See how Artificial Intelligence (AI) is being used for Covid19 in [AI and Covid19](https://github.com/biplav-s/covid19-info/wiki/AI-and-COVID-19) page.
