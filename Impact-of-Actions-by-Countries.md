@@ -1,5 +1,5 @@
-## Outlook of End and Where More action is needed.
-* [By countries](https://www.endcoronavirus.org/states)
+## Outlook of end and where more action is needed.
+* [By countries](https://www.endcoronavirus.org/countries)
 * [By US states](https://www.endcoronavirus.org/states)
 
 ## Herd Immunity v/s Social Distancing - Case Study from Europe
