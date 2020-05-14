@@ -59,6 +59,7 @@
 >>* Search tool by IBM on [technical papers](https://www.research.ibm.com/covid19/deep-search/)[3 April 2020]
 >>* Search tool by [Iowa State University's BOA system](http://boa.cs.iastate.edu/boac/index.php)[1 April 2020]
 >>* [LitCovid](https://www.ncbi.nlm.nih.gov/research/coronavirus/): A portal with manually curated research literature on COVID-19 in PubMed [Continuously updated]; a [linked data version](https://github.com/fhircat/CORD-19-on-FHIR) is also available annotated in Patient Intervention Comparison Outcome (PICO) ontology.
+>>* Advancements made with dataset made available, [an update](https://towardsdatascience.com/fighting-covid-19-with-open-access-and-ai-9a4df3cbe8c0)[April 2020]
 
 >* Competition
 >>* COVIDX launch $100K prize competition to develop AI to combat Covid-19 pandemic, [Competition](https://covidai.org/)
