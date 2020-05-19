@@ -11,7 +11,7 @@
 ## About the disease
   1. Information from United Nation's [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) [Continously updated]
   2. Information from USA's Center for Disease Control, Site of [CDC](https://www.cdc.gov/coronavirus/2019-ncov/faq.html), [Continously updated]
-  3. The RNA makeup of SARS-CoV-2[Bad News Wrapped in Protein: Inside the Coronavirus Genome](https://www.nytimes.com/interactive/2020/04/03/science/coronavirus-genome-bad-news-wrapped-in-protein.html)[April 3, 2020]
+  3. The RNA makeup of SARS-CoV-2, [Bad News Wrapped in Protein: Inside the Coronavirus Genome](https://www.nytimes.com/interactive/2020/04/03/science/coronavirus-genome-bad-news-wrapped-in-protein.html)[April 3, 2020]
   
 ## Impact
 1.   Facebook Post by [Dr. Craig Feied](https://www.facebook.com/craig.feied/posts/10158020035772622)[Feb 26, 2020] on likely scenarios.
