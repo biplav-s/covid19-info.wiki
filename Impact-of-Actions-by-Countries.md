@@ -2,6 +2,12 @@
 * [By countries](https://www.endcoronavirus.org/countries)
 * [By US states](https://www.endcoronavirus.org/states)
 
+## Interim Analysis on Action and Outcome
+Tragedy is not over and the estimates are not perfect. However, a pattern on actions and outcomes is appearing. Hopefully this gives lessons on what to do for future surges.
+
+* In India, by mid-May, upto [37-71K deaths and 3M cases avoided](https://indianexpress.com/article/india/coronavirus-infection-india-lockdown-niti-aayog-6423089/). The stimulus given to economy to overcome the impact of lockdown is $307B.
+* In US, [at least 36K deaths were avoidable](https://www.nytimes.com/2020/05/20/us/coronavirus-distancing-deaths.html). The stimulus given to economy to overcome the impact of lockdown is $5TB.
+
 ## Herd Immunity v/s Social Distancing - Case Study from Europe
 
 ![](https://github.com/biplav-s/covid19-info/blob/master/files/sweden-apr2020.png)
