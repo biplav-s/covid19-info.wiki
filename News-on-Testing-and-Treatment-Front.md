@@ -24,4 +24,8 @@
 * NIH clinical trial of investigational vaccine for COVID-19 begins, [Press release](https://www.nih.gov/news-events/news-releases/nih-clinical-trial-investigational-vaccine-covid-19-begins)[March 16, 2020]
 * Covid19 vaccine Human Trials- Jennifer Haller to be the first person to be given the first shot of the vaccine for covid19 as part of clinical trials in Seattle. [Source](https://www.weforum.org/agenda/2020/03/human-trial-coronavirus-vaccine-covid19-health-science/)
 
+### What Does Not Work
+* [Fever-Detecting Drones Don’t Work](https://slate.com/technology/2020/05/fever-detecting-drones-coronavirus-draganfly-research.html), May 2020.
+* [WHO Halts Hydroxychloroquine Trial Over Safety Concerns](https://www.npr.org/sections/coronavirus-live-updates/2020/05/25/861913688/who-halts-hydroxychloroquine-trial-over-safety-concerns), and the [associated paper in Lancet](https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(20)31180-6/fulltext)[May 2020].
+
 _Includes Contributions by Madhavan Pallan_
