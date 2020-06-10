@@ -82,4 +82,5 @@
 
 1. Maintained at [Columbia University](http://www.kiragoldner.com/covid19/) [Continously updated]
 2. TED talks about viruses, [playlist](https://www.ted.com/playlists/735/the_fight_against_viruses) [Continously updated]
+3. Resources for journalists, [provided by SciLine](https://www.sciline.org/) [Continously updated].
 
