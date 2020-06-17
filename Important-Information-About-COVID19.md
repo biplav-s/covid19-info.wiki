@@ -35,6 +35,7 @@
 1. Singapore contained Coronavirus. Could other countries learn from its approach?, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/singapore-response-contained-coronavirus-covid19-outbreak) [March 5, 2020]
 1. 3 charts that helped change coronavirus policy in the UK and US, World Economic Forum [article](https://www.weforum.org/agenda/2020/03/3-charts-that-changed-coronavirus-policy-in-the-uk-and-us/) [March 17, 2020]
 1. A summary of methods available to determine what interventions work - [Which interventions work best in a pandemic?](https://science.sciencemag.org/content/368/6495/1063), Johannes Haushofer, C. Jessica, E. Metcalf, Science: Vol. 368, Issue 6495, pp. 1063-1065. [5 June 2020]
+1. Article on anticipated second wave in US - [America Is Done With COVID-19. COVID-19 Isn’t Done With America](https://time.com/5852913/covid-second-wave/). [12 June 2020]
   
 ## Treatment
 1. See wiki about [news on testing and treatments](https://github.com/biplav-s/covid19-info/wiki/News-on-Testing-and-Treatment-Front).
