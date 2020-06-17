@@ -3,7 +3,8 @@
 ### About Disease and Symptoms
 * Loss of Smell Isn't Just a Coronavirus Symptom. It Could Be Key to Slowing the Spread. [Esquire article](https://www.esquire.com/news-politics/a32030330/coronavirus-sense-of-smell-covid-19/)[April 3, 2020]
 * [Nature paper](https://www.nature.com/articles/s41591-020-0869-5) reporting that 44% cases in China were without symptoms. [April 15, 2020]
-* Role of Vitamin-D  in increased COVID-10 mortality rate(https://news.northwestern.edu/stories/2020/05/vitamin-d-appears-to-play-role-in-covid-19-mortality-rates/)[May 7, 2020]
+* [Role of Vitamin-D  in increased COVID-10 mortality rate](https://news.northwestern.edu/stories/2020/05/vitamin-d-appears-to-play-role-in-covid-19-mortality-rates/) [May 7, 2020]
+* [How Exactly Do You Catch Covid-19? There Is a Growing Consensus](https://www.wsj.com/articles/how-exactly-do-you-catch-covid-19-there-is-a-growing-consensus-11592317650), an article in Wall Street Journal, [June 16, 2020].
 
 
 ### Building Immunity    
