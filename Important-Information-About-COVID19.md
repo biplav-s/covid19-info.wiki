@@ -7,6 +7,7 @@
 4. View from India using crowd-sourced [COVID-19 Tracker](https://www.covid19india.org/), [Continously updated]
 5. View of transmission factor for different US states [Rt](https://rt.live/), [Continously updated]. Here is [explanation and notebook on implementation](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
 6. Which regions are in control and where not - [by countries](https://www.endcoronavirus.org/countries) and [by US states](https://www.endcoronavirus.org/states).
+7. [Risk levels in US, by counties](https://globalepidemics.org/key-metrics-for-covid-suppression/) calculated by finding 7-day moving averages.
 
 ## About the disease
   1. Information from United Nation's [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) [Continously updated]
