@@ -58,6 +58,8 @@
 
 >* Data - Fine-grained US data by [New York Times](https://github.com/nytimes/covid-19-data)[Data updated frequently]
 
+>* Data about government interventions - [Oxford Covid-19 Government Response Tracker (OxCGRT)](https://github.com/OxCGRT/covid-policy-tracker)[Continuously updated]
+
 >* NLP data by Allen Institute and others, [Open Research Challenge on Kaggle](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
 >>* Search tool by IBM on [technical papers](https://www.research.ibm.com/covid19/deep-search/)[3 April 2020]
 >>* Search tool by [Iowa State University's BOA system](http://boa.cs.iastate.edu/boac/index.php)[1 April 2020]
