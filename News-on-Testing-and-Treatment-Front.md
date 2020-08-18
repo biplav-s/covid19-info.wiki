@@ -20,6 +20,7 @@
 
 
 ### Testing for Corona Virus
+* CDC's primer on [Testing for COVID19](https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/testing.html) [Continuously updated].
 * [Corona testing and footaball](https://medium.com/@FBodensteiner/corona-testing-what-are-the-options-for-the-bundesliga-cd6cdfe82fd2) matches in Euorpe, [April 24, 2020].
 * View on US COVID-19 tests - [Majority of US Covid tests are garbage, wasted: Bill Gates](https://indianexpress.com/article/coronavirus/majority-of-us-covid-tests-are-garbage-wasted-bill-gates-6544676/)[August 7, 2020]
 
