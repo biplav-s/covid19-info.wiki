@@ -1,6 +1,11 @@
 
 
 ### About Disease and Symptoms
+* [A Supercomputer Analyzed Covid-19 — and an Interesting New Theory Has Emerged](https://elemental.medium.com/a-supercomputer-analyzed-covid-19-and-an-interesting-new-theory-has-emerged-31cb8eba9d63) [September 1, 2020]
+> * Simulation on Summit supercomputer reveals working of virus
+> * Virus enters the body through ACE2 receptors in the nose, then proceeds through the body, entering cells in other places where ACE2 is also present: the intestines, kidneys, and heart. Then upregulates ACE2 receptors in lung. 
+> * Virus increases production of hyaluronic acid (HLA) in the lungs, making it absorb fluids in lungs.
+> * Evidence is found to support [Bradykinin hypothesis](https://www.the-scientist.com/news-opinion/is-a-bradykinin-storm-brewing-in-covid-19--67876) - a chemical which regulates blood pressure.  This increases vascular permeability making blood vessels leaky.
 * Loss of Smell Isn't Just a Coronavirus Symptom. It Could Be Key to Slowing the Spread. [Esquire article](https://www.esquire.com/news-politics/a32030330/coronavirus-sense-of-smell-covid-19/)[April 3, 2020]
 * [Nature paper](https://www.nature.com/articles/s41591-020-0869-5) reporting that 44% cases in China were without symptoms. [April 15, 2020]
 * [Role of Vitamin-D  in increased COVID-10 mortality rate](https://news.northwestern.edu/stories/2020/05/vitamin-d-appears-to-play-role-in-covid-19-mortality-rates/) [May 7, 2020]
