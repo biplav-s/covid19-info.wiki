@@ -5,6 +5,7 @@
 ## Interim Analysis on Action and Outcome
 Tragedy is not over and the estimates are not perfect. However, a pattern on actions and outcomes is appearing. Hopefully this gives lessons on what to do for future surges.
 
+* Commentary on US approach to COVID19 - [America Is Trapped in a Pandemic Spiral](https://www.theatlantic.com/health/archive/2020/09/pandemic-intuition-nightmare-spiral-winter/616204/) [9 Sep 2020].
 * In India, by mid-May, upto [37-71K deaths and 3M cases avoided](https://indianexpress.com/article/india/coronavirus-infection-india-lockdown-niti-aayog-6423089/). The stimulus given to economy to overcome the impact of lockdown is $307B.
 * In US, [at least 36K deaths were avoidable](https://www.nytimes.com/2020/05/20/us/coronavirus-distancing-deaths.html). The stimulus given to economy to overcome the impact of lockdown is $5TB.
 
