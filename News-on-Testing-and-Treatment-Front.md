@@ -19,6 +19,9 @@
 ### Policy and Tackling COVID19
 * [Coronavirus Government Response Tracker](https://www.bsg.ox.ac.uk/research/research-projects/coronavirus-government-response-tracker) - "Oxford COVID-19 Government Response Tracker (OxCGRT) systematically collects information on several different common policy responses that governments have taken to respond to the pandemic on 18 indicators such as school closures and travel restrictions. It now has data from more than 180 countries." [Continously updated]
 * Policy intervention and its impact - [States That Imposed Few Restrictions Now Have the Worst Outbreaks](https://www.nytimes.com/interactive/2020/11/18/us/covid-state-restrictions.html) [18 Nov 2020]
+* Impact of masks policies
+>* Mathematical analysis of policy in US - [A new data-driven model shows that wearing masks saves lives – and the earlier you start, the better](https://theconversation.com/a-new-data-driven-model-shows-that-wearing-masks-saves-lives-and-the-earlier-you-start-the-better-149621)[13 Nov 2020]
+>* Mask impact in Kansas - [CDC report: COVID-19 cases dropped in Kansas counties with mask orders, rose in others](https://www.msn.com/en-us/news/us/cdc-report-covid-19-cases-dropped-in-kansas-counties-with-mask-orders-rose-in-others/ar-BB1bdO2X) [20 Nov 2020]
 
 
 ### Technology and Tackling Disease
