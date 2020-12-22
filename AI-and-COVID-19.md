@@ -15,3 +15,6 @@ Artificial Intelligence (AI) methods provide decision support tools for decision
 
 ## Tools and Issues
 1. Apple-Google collaboration on feature for contact tracing and reach. Article - [Explained: What Apple-Google Covid feature does, and why it doesn’t work in India](https://indianexpress.com/article/explained/what-apple-google-covid-feature-does-and-why-it-doesnt-work-in-india-6480708/) [29 June 2020]
+1. Chatbots and COVID19
+>1. Symptoms of COVID - [CDC tool in the US](https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html), 
+>2. [Chatbots in the fight against the COVID-19 pandemic](https://www.nature.com/articles/s41746-020-0280-0) [May 2020]
