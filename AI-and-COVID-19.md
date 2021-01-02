@@ -7,9 +7,10 @@ Artificial Intelligence (AI) methods provide decision support tools for decision
 * AI in the Age of COVID-19, by Oren Etzioni and Nicole DeCario, [Blog](https://medium.com/ai2-blog/ai-in-the-age-of-covid-19-5335b59efb81)[26 March 2020]
 
 ## Scientific Papers
-1. [Artificial Intelligence (AI) applications for COVID-19 pandemic](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7195043/), R. Vaishaya et al, Diabetes Metab Syndr. 2020 July-August; 14(4): 337–339, doi: 10.1016/j.dsx.2020.04.012, Apr 2020.
+1. [Artificial Intelligence (AI) applications for COVID-19 pandemic](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7195043/), R. Vaishaya et al, Diabetes Metab Syndr. 2020 July-August; 14(4): 337–339, doi: 10.1016/j.dsx.2020.04.012, Apr 2020. - Early paper on potential applications
 1. [Call for transparency of COVID-19 models](https://science.sciencemag.org/content/368/6490/482.2), C. Michael Barton et al, Science  01 May 2020:Vol. 368, Issue 6490, pp. 482-483, DOI: 10.1126/science.abb8637.
-1. [Mapping the Landscape of Artificial Intelligence Applications against COVID-19](https://www.jair.org/index.php/jair/article/view/12162), J. Bullock et al, Journal of Artificial Intelligence Research 69, 807-845, 2020.
+1. [Mapping the Landscape of Artificial Intelligence Applications against COVID-19](https://www.jair.org/index.php/jair/article/view/12162), J. Bullock et al, Journal of Artificial Intelligence Research 69, 807-845, 2020. - Comprehensive paper on work reported between Jan 1- Aug 1, 2020.
+1. [Chatbots in the fight against the COVID-19 pandemic](https://www.nature.com/articles/s41746-020-0280-0), Miner, A.S., Laranjo, L. & Kocaballi, A.B. Chatbots in the fight against the COVID-19 pandemic. NPJ Digit. Med. 3, 65 (2020). [May 2020]
 
 ## Insights from [COVID-19 Open Research Dataset Challenge (CORD-19)](https://www.kaggle.com/allen-institute-for-ai/CORD-19-research-challenge/)
 1. [Investigating Diseases and Chemicals in COVID-19 Literature with Text Mining](https://www.researchgate.net/profile/Amir_Karami/publication/342319115_Investigating_Diseases_and_Chemicals_in_COVID-19_Literature_with_Text_Mining_Preprint/links/5efa213d45851550507b3794/Investigating-Diseases-and-Chemicals-in-COVID-19-Literature-with-Text-Mining-Preprint.pdf), Amir Karami, Brandon Bookstaver, Melissa Nolan, Preprint, June 2020.
@@ -18,4 +19,3 @@ Artificial Intelligence (AI) methods provide decision support tools for decision
 1. Apple-Google collaboration on feature for contact tracing and reach. Article - [Explained: What Apple-Google Covid feature does, and why it doesn’t work in India](https://indianexpress.com/article/explained/what-apple-google-covid-feature-does-and-why-it-doesnt-work-in-india-6480708/) [29 June 2020]
 1. Chatbots and COVID19
 >1. Symptoms of COVID - [CDC tool in the US](https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html), 
->2. [Chatbots in the fight against the COVID-19 pandemic](https://www.nature.com/articles/s41746-020-0280-0) [May 2020]
