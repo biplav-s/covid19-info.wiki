@@ -3,11 +3,12 @@
 ## What's the status - minute by minute?
 1. Global view from [Johns Hopkins University dashboard](https://www.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6), [Continously updated]
 2. Global view from the [New York Times](https://www.nytimes.com/interactive/2020/world/coronavirus-maps.html), [Continously updated]
-3. A peek into the [exponential growth of COVID-19](http://91-divoc.com/pages/covid-visualization/), [updated daily]
-4. View from India using crowd-sourced [COVID-19 Tracker](https://www.covid19india.org/), [Continously updated]
-5. View of transmission factor for different US states [Rt](https://rt.live/), [Continously updated]. Here is [explanation and notebook on implementation](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
-6. Which regions are in control and where not - [by countries](https://www.endcoronavirus.org/countries) and [by US states](https://www.endcoronavirus.org/states).
-7. [Risk levels in US, by counties](https://globalepidemics.org/key-metrics-for-covid-suppression/) calculated by finding 7-day moving averages.
+3. Global view from the [World Health Organization](https://covid19.who.int/), [Continously updated]
+4. A peek into the [exponential growth of COVID-19](http://91-divoc.com/pages/covid-visualization/), [updated daily]
+5. View from India using crowd-sourced [COVID-19 Tracker](https://www.covid19india.org/), [Continously updated]
+6. View of transmission factor for different US states [Rt](https://rt.live/), [Continously updated]. Here is [explanation and notebook on implementation](https://github.com/k-sys/covid-19/blob/master/Realtime%20R0.ipynb).
+7. Which regions are in control and where not - [by countries](https://www.endcoronavirus.org/countries) and [by US states](https://www.endcoronavirus.org/states).
+8. [Risk levels in US, by counties](https://globalepidemics.org/key-metrics-for-covid-suppression/) calculated by finding 7-day moving averages.
 
 ## About the disease
   1. Information from United Nation's [World Health Organization](https://www.who.int/emergencies/diseases/novel-coronavirus-2019) [Continously updated]
