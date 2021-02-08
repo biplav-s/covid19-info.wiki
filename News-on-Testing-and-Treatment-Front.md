@@ -37,6 +37,7 @@
 * View on US COVID-19 tests - [Majority of US Covid tests are garbage, wasted: Bill Gates](https://indianexpress.com/article/coronavirus/majority-of-us-covid-tests-are-garbage-wasted-bill-gates-6544676/)[August 7, 2020]
 
 ### Vaccination
+* Vaccines and algorithms - [Where Do Vaccine Doses Go, and Who Gets Them? The Algorithms Decide](https://www.nytimes.com/2021/02/07/technology/vaccine-algorithms.html)[Feb 7, 2021]. 
 * How to vaccinate? An article in New York Times on usage of game theory titled - [‘The Pandemic Is a Prisoner’s Dilemma Game’](https://www.nytimes.com/2020/12/20/health/virus-vaccine-game-theory.html) [Dec 20, 2020]. Related paper - [Prioritising COVID-19 vaccination in changing social and epidemiological landscapes](https://www.medrxiv.org/content/10.1101/2020.09.25.20201889v2), Sep 2020.
 * Vaccine search continues as per survey in Nature - [Evolution of the COVID-19 vaccine development landscape](https://www.nature.com/articles/d41573-020-00151-8)[Sep 3, 2020]
 * NIH clinical trial of investigational vaccine for COVID-19 begins, [Press release](https://www.nih.gov/news-events/news-releases/nih-clinical-trial-investigational-vaccine-covid-19-begins)[March 16, 2020]
