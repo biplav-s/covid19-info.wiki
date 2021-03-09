@@ -29,6 +29,7 @@
 * Using drones to deliver supplies. [Source 1](https://www.ft.com/content/c7d0dee1-6125-475c-9cc7-78f4671d7cea), [Source 2](https://www.theverge.com/2019/11/6/20951213/ups-drone-delivery-prescription-medication-north-carolina-pharmacy-matternet)
 * Using drones to ensure social distancing. [News from India](https://www.newscientist.com/article/2243058-us-start-up-is-testing-drones-in-india-to-enforce-social-distancing/).
 * Apple-Google collaboration on feature for contact tracing and reach. Article - [Explained: What Apple-Google Covid feature does, and why it doesn’t work in India](https://indianexpress.com/article/explained/what-apple-google-covid-feature-does-and-why-it-doesnt-work-in-india-6480708/) [29 June 2020]
+* What technology works. Article - [3 medical innovations fueled by COVID-19 that will outlast the pandemic](https://theconversation.com/3-medical-innovations-fueled-by-covid-19-that-will-outlast-the-pandemic-156464) [9 March 2021]
 
 
 ### Testing for Corona Virus
