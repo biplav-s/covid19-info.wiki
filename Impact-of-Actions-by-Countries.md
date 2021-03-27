@@ -1,3 +1,7 @@
+## COVID policies around the world
+* Article in The Conversation - [What we learned from tracking every COVID policy in the world](https://theconversation.com/what-we-learned-from-tracking-every-covid-policy-in-the-world-157721) [24 March 2021]
+* Oxford COVID-19 Government Response Tracker - ["the largest repository of global evidence relating to pandemic policies with more than 600 data collectors tracking 20 different categories of coronavirus response, including lockdown, health, economic, and vaccine policies in 186 countries"](https://www.bsg.ox.ac.uk/research/research-projects/covid-19-government-response-tracker)
+
 ## Outlook of end and where more action is needed.
 * [By countries](https://www.endcoronavirus.org/countries)
 * [By US states](https://www.endcoronavirus.org/states)
