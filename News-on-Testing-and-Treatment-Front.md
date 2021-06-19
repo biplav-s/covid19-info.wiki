@@ -25,6 +25,7 @@
 
 
 ### Technology and Tackling Disease
+* Medicines: [Researchers Identify 16 Medicines That Could Be Used to Treat COVID-19](https://ruvid.org/ri-world/researchers-identify-16-medicines-that-could-be-used-to-treat-covid-19/). "The researchers studied 1,825 medicines approved by the U.S. Food and Drug Administration, which are connected to 27,830 protein structures. In comparing the topological structure of the proteins available in the Protein Data Bank with the 23 proteins of the SARS-CoV-2 coronavirus, they identified 16 medicines that act against the three viral proteins found to have highly significant topological similarities to target protein structures of the known medicines". [16 June 2021]
 * Self-reporting disease tracker: [United Kingdom](https://covid.joinzoe.com/), [Singapore](https://www.businessinsider.in/tech/news/singapore-is-using-a-high-tech-surveillance-app-to-track-the-coronavirus-keeping-schools-and-businesses-open-heres-how-it-works-/articleshow/74797714.cms), [India](https://thenextweb.com/in/2020/03/25/india-is-building-a-coronavirus-tracker-app-fueled-by-your-location-data/)
 * Using drones to deliver supplies. [Source 1](https://www.ft.com/content/c7d0dee1-6125-475c-9cc7-78f4671d7cea), [Source 2](https://www.theverge.com/2019/11/6/20951213/ups-drone-delivery-prescription-medication-north-carolina-pharmacy-matternet)
 * Using drones to ensure social distancing. [News from India](https://www.newscientist.com/article/2243058-us-start-up-is-testing-drones-in-india-to-enforce-social-distancing/).
